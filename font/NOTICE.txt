@@ -1,0 +1,9 @@
+Copyright (C) 1999 Arphic Technology Co., Ltd.
+Make Me a Hanzi by Shaunak Kishore, via Hanzi Writer Data 2.0.1 by David Chanin.
+Modified 2026-12-16 for ChickieGame. YuWan Doodle rebuilds the Hanzi from stroke center lines with new placement, proportions, pen motion and square pixels. Custom drawings replace selected characters. Latin, digits and symbols are newly drawn. Distributed under the Arphic Public License, without warranty.
+
+https://registry.npmjs.org/hanzi-writer-data/-/hanzi-writer-data-2.0.1.tgz
+https://github.com/chanind/hanzi-writer-data
+https://github.com/skishore/makemeahanzi
+
+2026-12-24 YuLai website edition. The web font was subset to the characters used here and converted to WOFF2. The glyph designs are unchanged. This version retains the Arphic Public License.

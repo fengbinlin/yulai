@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>拼鱼实验室｜鱼来</title>
+<meta name="description" content="鲨鱼＋海龟＋水母＋河豚＝？？？《鱼来》是一款能改基因的斗鱼游戏。来拼鱼实验室试试 625 种组合，复制基因带回游戏。">
+<meta name="theme-color" content="#084671">
+<meta property="og:title" content="拼鱼实验室｜鱼来">
+<meta property="og:image" content="https://fengbinlin.github.io/yulai/assets/cover.png">
+<meta property="og:description" content="鲨鱼＋海龟＋水母＋河豚＝？？？自己拼一条试试！">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../font/yuwan.woff2">
+<link rel="stylesheet" href="../style.css">
+<script defer src="../sea.js"></script>
+<script defer src="recipes.js"></script><script defer src="lab.js"></script>
+</head>
+<body class="lab">
+<div class="ocean" aria-hidden="true"><div class="rays"></div><div class="ripples"></div><div class="bubbles"></div></div>
+<header>
+ <a class="brand" href="../" aria-label="鱼来首页"><img src="../assets/ToothyFish.png" alt="">鱼来</a>
+ <nav aria-label="网站导航"><a href="../">首页</a><a href="../guide/">玩法详解</a><a aria-current="page" href="../lab/">拼鱼实验室</a></nav>
+ <button class="join" data-join aria-haspopup="dialog" aria-label="加入玩家群"><svg aria-hidden="true" width="23" height="21" viewBox="0 0 23 21"><path fill="currentColor" d="M2 0H21V2H23V15H21V17H10V19H7V21H4V17H2V15H0V2H2Z"/><path fill="#123865" d="M4 7h3v3H4zM10 7h3v3h-3zM16 7h3v3h-3z"/></svg><span>玩家群</span></button>
+</header>
+<main class="wrap">
+ <h1>拼鱼实验室</h1>
+ <p class="lead">挑四个部位，拼一条能带回游戏的鱼。</p>
+ <div class="bench">
+  <div class="left">
+   <section class="tank" aria-label="拼装预览">
+    <div class="tankTop"><b id="code"></b><button id="shuffle"><svg width="15" height="15" viewBox="0 0 15 15" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M0 0h15v15H0zM2 2v3h3V2zM10 2v3h3V2zM2 10v3h3v-3zM10 10v3h3v-3zM6 6v3h3V6z"/></svg> 随机拼一条</button></div>
+    <div class="viewer"><img src="../fish/0000.png" id="result" alt="拼好的鱼" width="480" height="480"><p id="loading" role="status" hidden>正在捞鱼…</p></div>
+    <div class="gene" aria-label="基因片段"></div>
+   </section>
+   <div class="actions"><button id="copy" class="btn">复制基因</button><button class="btn sky" id="share">分享配方</button></div>
+   <div class="minor"><button id="reset">恢复初始</button><a id="save" download="鱼来.png" href="../fish/0000.png">保存鱼图 ↓</a></div>
+  </div>
+  <section class="parts" aria-label="从每行选择一种生物" id="choices"></section>
+ </div>
+ <div class="receipt"><img src="../assets/doctor.png" alt=""><div><h2>怎么把鱼带回游戏？</h2>
+ <p>点「复制基因」，打开《鱼来》的基因研究所，在船舱留一个空位，点「粘贴生成」。如果在另一台设备玩，先把完整的字母串发过去。</p>
+ <p>这里展示 625 种固定拼装的外形。配种会发生遗传和变异，游姿和战斗表现要进游戏才知道。</p></div>
+ </div>
+ <details class="manual"><summary>查看完整基因和分享链接</summary>
+ <label for="dna">粘贴到游戏的基因</label><textarea id="dna" readonly rows="4" spellcheck="false"></textarea>
+ <label for="link">发给朋友的配方</label><input id="link" readonly>
+ </details>
+ <p class="return"><a href="../guide/">查看玩法详解 →</a></p>
+ <noscript>请启用 JavaScript 进行拼装。</noscript>
+</main>
+<div id="toast" hidden role="status"></div>
+<dialog id="community" aria-labelledby="ctitle">
+ <button class="close" aria-label="关闭" type="button">×</button>
+ <img class="greeter" src="../assets/doctor.png" alt="">
+ <h2 id="ctitle">鱼来玩家群</h2><p>带上你的怪鱼，来群里约一架！</p>
+ <b>QQ 群号</b><strong tabindex="0">1060506880</strong>
+ <button class="btn" data-copygroup>复制群号</button><small role="status"></small>
+</dialog>
+</body>
+</html>
