@@ -58,7 +58,7 @@ function show(value){
  if(location.protocol!=='file:') history.replaceState(null,'',url);
  $('dna').value=dna;
  $('link').value=location.protocol==='file:'?'https://fengbinlin.github.io/yulai/lab/#'+key:url.href;
- $('save').href='../fish/'+key+'.png';$('save').download='鱼来-'+key+'.png';
+ $('save').href='../fish/'+key+'.png';$('save').download='这也是鱼？-'+key+'.png';
  const strand=document.querySelector('.gene');
  strand.innerHTML=[...dna.slice(24,40)].map(c=>'<i class="'+c+'">'+c+'</i>').join('');
  target.hidden=true;$('loading').hidden=false;$('loading').textContent='正在捞鱼…';

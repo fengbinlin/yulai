@@ -1,10 +1,10 @@
-# 鱼来
+# 这也是鱼？
 
 [游戏官网](https://fengbinlin.github.io/yulai/) · [玩法详解](https://fengbinlin.github.io/yulai/guide/) · [拼鱼实验室](https://fengbinlin.github.io/yulai/lab/)
 
 鲨鱼＋海龟＋水母＋河豚＝？？？
 
-《鱼来》是一款可以自由改造鱼的斗鱼游戏。选出头部、身体、腹部和尾部，拼一条怪鱼，看看它能不能当擂主。
+《这也是鱼？》是一款可以自由改造鱼的斗鱼游戏。选出头部、身体、腹部和尾部，拼一条怪鱼，看看它能不能当擂主。
 
 ## 在浏览器里拼鱼
 
@@ -16,4 +16,4 @@
 
 ## 素材
 
-游戏图像和标识来自《鱼来》。鱼丸涂鸦体的网页子集、来源和授权见 [字体说明](font/NOTICE.txt) 与 [Arphic Public License](font/ARPHICPL.TXT)。
+游戏图像和标识来自《这也是鱼？》。鱼丸涂鸦体的网页子集、来源和授权见 [字体说明](font/NOTICE.txt) 与 [Arphic Public License](font/ARPHICPL.TXT)。
